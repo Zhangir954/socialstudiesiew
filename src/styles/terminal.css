@@ -1,0 +1,59 @@
+/* Command terminal: retro desktop with icons, a window area and a taskbar. */
+.desktop { height: 100vh; display: grid; grid-template-columns: 116px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+.desktop.team-usa { --accent: var(--usa); }
+.desktop.team-ussr { --accent: var(--ussr); }
+.desktop.team-india { --accent: var(--india-2); }
+.desk-icons { grid-row: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px; overflow: auto; }
+.desk-icon { all: unset; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 2px; min-height: 64px; cursor: pointer; color: #fff; text-align: center; font-size: 13px; line-height: 1.15; border: 1px dotted transparent; }
+.desk-icon:focus-visible { border-color: #fff; }
+.desk-icon.active .icon-label { background: #000080; }
+.desk-icon .icon-label { padding: 1px 4px; text-shadow: 1px 1px #000; }
+.desk-icon.locked { cursor: not-allowed; opacity: .55; }
+.desk-icon.locked .icon { filter: grayscale(1); }
+.icon-wrap { position: relative; display: inline-block; }
+.icon-wrap .lock { position: absolute; right: -8px; bottom: -6px; }
+.icon svg { display: block; }
+
+.desk-area { grid-row: 1; display: flex; gap: 8px; padding: 10px 10px 10px 0; min-height: 0; }
+.desk-window { flex: 1; min-width: 0; display: flex; }
+.desk-window > .window { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.desk-window .title-bar { background: linear-gradient(90deg, var(--accent), #556); }
+.desk-window .window-body { flex: 1; overflow: auto; }
+.desk-side { flex: 0 0 300px; display: flex; min-height: 0; }
+.desk-side[hidden] { display: none; }
+.desk-side > .window { flex: 1; overflow: auto; }
+.proposal { background: #fff; border: 1px solid #999; padding: 6px 8px; margin-bottom: 6px; }
+.prop-head { display: flex; justify-content: space-between; }
+.votes { font-weight: 700; color: var(--accent, #333); }
+.proposal p { margin: 4px 0 0; font-size: 14px; }
+.prop-text { font-family: var(--type); }
+
+.taskbar { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; background: var(--face); padding: 4px 8px; box-shadow: inset 0 1px #fff, inset 0 2px #dfdfdf; }
+.taskbar-team { display: flex; align-items: center; gap: 4px; padding: 2px 8px; box-shadow: inset -1px -1px #0a0a0a, inset 1px 1px #fff; }
+.taskbar-info { display: flex; gap: 14px; flex: 1; font-size: 14px; }
+.tb-phase { font-weight: 700; }
+.taskbar-clock { display: flex; align-items: center; gap: 6px; padding: 2px 10px; box-shadow: inset 1px 1px grey, inset -1px -1px #fff; font-size: 14px; }
+.taskbar-clock .countdown { font-size: 24px; }
+.tb-label { color: var(--muted); }
+
+.telegrams { display: grid; gap: 12px; max-width: 760px; }
+.telegram { background: var(--paper); border: 1px solid #998; padding: 10px 14px; box-shadow: 2px 2px 0 rgba(0,0,0,.3); }
+.telegram-head { font-family: var(--type); font-weight: 700; letter-spacing: .12em; border-bottom: 1px dashed #998; padding-bottom: 4px; }
+.telegram p { font-size: 17px; margin: 8px 0 0; }
+.archive-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+.decision-form { max-width: 820px; }
+.decision-form .opt-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.india-form { max-width: 820px; }
+.expose { max-width: 520px; display: grid; gap: 10px; }
+.classified .typewriter { font-size: 17px; }
+/* Decision Order in two columns so the Send button fits on a 768px-tall laptop. */
+.decision-form:not(.compact) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; max-width: 980px; }
+.decision-form:not(.compact) > fieldset:nth-of-type(1),
+.decision-form:not(.compact) > fieldset:nth-of-type(5),
+.decision-form:not(.compact) > .cost-line,
+.decision-form:not(.compact) > .error { grid-column: 1 / -1; }
+.decision-form:not(.compact) .opt-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.decision-form:not(.compact) .opt { min-height: 34px; }
+.decision-form:not(.compact) fieldset { margin-bottom: 6px; padding-top: 4px; padding-bottom: 6px; }
+.decision-form:not(.compact) > button { grid-column: 1 / -1; justify-self: start; }
+.desk-window .muted { margin: 0 0 6px; }

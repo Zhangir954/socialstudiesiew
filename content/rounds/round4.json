@@ -1,0 +1,253 @@
+{
+  "n": 4,
+  "title": "Cuban Missile Crisis + Sino-Indian War",
+  "date": "October 1962",
+  "newsflash": "Summary: On 22 October 1962 President Kennedy tells Americans on radio and television that offensive missile sites are being prepared in Cuba. Four days later a White House memo reports that Indian troops are in retreat along a wide area of their border with China.",
+  "newsflashCitation": {
+    "archive": "John F. Kennedy Presidential Library; Office of the Historian (FRUS 1961-63 vol. XIX, doc. 181)",
+    "item": "Radio and Television Address on the Soviet Arms Build-up in Cuba (JFKWHA-142-001); Kaysen to Kennedy, 26 Oct 1962",
+    "date": "22-26 October 1962",
+    "url": "https://www.jfklibrary.org/asset-viewer/archives/jfkwha-142-001"
+  },
+  "archive": {
+    "usa": [
+      {
+        "id": "r4-usa-jfk",
+        "title": "Kennedy's address on the Soviet arms build-up in Cuba (opening)",
+        "type": "audio",
+        "file": "media/usa/r4-jfk-address-22oct1962.mp3",
+        "excerpt": "Additional sites not yet completed appear to be designed for intermediate range ballistic missiles--capable of traveling more than twice as far--and thus capable of striking most of the major cities in the Western Hemisphere, ranging as far north as Hudson Bay, Canada, and as far south as Lima, Peru.",
+        "citation": {
+          "archive": "John F. Kennedy Presidential Library and Museum",
+          "item": "Radio and Television Address to the American People on the Soviet Arms Build-up in Cuba, JFKWHA-142-001",
+          "date": "22 October 1962",
+          "url": "https://www.jfklibrary.org/asset-viewer/archives/jfkwha-142-001"
+        },
+        "verify": false,
+        "transcript": "Good evening my fellow citizens:\n\nThis Government, as promised, has maintained the closest surveillance of the Soviet Military buildup on the island of Cuba. Within the past week, unmistakable evidence has established the fact that a series of offensive missile sites is now in preparation on that imprisoned island. The purpose of these bases can be none other than to provide a nuclear strike capability against the Western Hemisphere.\n\nUpon receiving the first preliminary hard information of this nature last Tuesday morning at 9 a.m., I directed that our surveillance be stepped up.",
+        "transcriptNote": "Transcript text from the JFK Library's transcript of the speech (https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-during-the-cuban-missile-crisis). Excerpt above is from the same transcript. The clip is the first 44 seconds; check by listening that it ends after \"stepped up.\"",
+        "clipNote": "Clip: 0:00 to 0:44 of JFKWHA-142-001-AU_WR.mp3."
+      }
+    ],
+    "ussr": [
+      {
+        "id": "r4-ussr-koretsky",
+        "title": "\"We demand peace, but if you touch...\" (Мы требуем мира, но если тронете...)",
+        "type": "image",
+        "excerpt": null,
+        "citation": {
+          "archive": "Princeton University Library, Digital Collections (Russian and East European Posters)",
+          "item": "My trebuem mira, no esli tronete..., Viktor Koretsky, Sovetskaya Rossiya",
+          "date": "1962",
+          "url": "https://digital-collections.princeton.edu/i/мы-требуем-мира-но-если/item/4725979a-46a9-45e6-8140-91c50f3fd365/viewer/1"
+        },
+        "verify": false,
+        "alt": "Soviet poster: a soldier in a helmet reads a book of Mayakovsky, with missiles behind him",
+        "rights": "In Copyright, rights-holder(s) unlocatable or unidentifiable (rightsstatements.org InC-RUU). Group decision (15 Dec 2026): not published here; description and link to the archive.",
+        "external": {
+          "url": "https://digital-collections.princeton.edu/i/мы-требуем-мира-но-если/item/4725979a-46a9-45e6-8140-91c50f3fd365/viewer/1",
+          "label": "See the poster at Princeton University Library",
+          "note": "Not stored on this website: the rights for a public site are not cleared. The link opens the archive's own copy in a new tab."
+        },
+        "summary": "A soldier in a helmet reads a book of Mayakovsky, with missiles behind him."
+      },
+      {
+        "id": "r4-ussr-pravda",
+        "title": "What Pravda printed (and left out), 23-27 October 1962",
+        "type": "text",
+        "file": "media/ussr/r4-pravda-1962-10-24.jpg",
+        "excerpt": "On Wednesday, 24 October, Pravda printed slogans at the top of the front page: \"BRIDLE THE HIGH-HANDED AMERICAN AGGRESSORS!\" \"HANDS OFF CUBA!\" ... On Saturday, 27 October, big slogans and all mention of \"American imperialists and aggressors\" disappeared entirely from the front page, and only the foreign news headlines continued a mild agitation.",
+        "citation": {
+          "archive": "U.S. Naval Institute Proceedings",
+          "item": "J. C. Pedersen, \"Soviet Reporting of the Cuban Crisis\", Proceedings vol. 91/10/752",
+          "date": "October 1965",
+          "url": "https://www.usni.org/magazines/proceedings/1965/october/soviet-reporting-cuban-crisis"
+        },
+        "verify": false,
+        "pending": true,
+        "omission": "It was left to a government statement, issued in the late evening hours, almost 24 hours after President Kennedy's broadcast, to \"explain\" in full the \"aggressive act\" and \"piracy\" of the United States. But not even this statement mentioned the Soviet missiles and bases in Cuba.",
+        "pendingNote": "The group's Pravda front-page images are not in the project yet: see MEDIA_TODO.md. The text excerpt works without them."
+      }
+    ],
+    "india": [
+      {
+        "id": "r4-india-frus181",
+        "title": "US memo to President Kennedy on the India-China war",
+        "type": "text",
+        "file": null,
+        "excerpt": "1. The Indians are in retreat along a wide area of their border in both the Northwest and the Northeast. ... 2. The Chinese offer of a cease-fire and mutual retreat of 20 kilometers from the present line of battle was rejected by the Indians. 3. Pravda characterized the offer as reasonable and urged the Indians to accept it. This and intelligence that Soviets told Nehru they couldn't intercede for him suggest that Soviets have decided to remain at least tacitly on Chinese side.",
+        "citation": {
+          "archive": "Office of the Historian, FRUS 1961-63 vol. XIX, South Asia",
+          "item": "Doc. 181, Memorandum From the President's Deputy Special Assistant for National Security Affairs (Kaysen) to President Kennedy",
+          "date": "26 October 1962",
+          "url": "https://history.state.gov/historicaldocuments/frus1961-63v19/d181"
+        },
+        "verify": false,
+        "label": "Intelligence file",
+        "excerptNote": "'Ambassador Nehru' in this memo is B. K. Nehru, India's ambassador in Washington."
+      },
+      {
+        "id": "r4-india-nehru",
+        "title": "Nehru: \"In New Delhi: Public Meeting\"",
+        "type": "text",
+        "file": null,
+        "excerpt": null,
+        "citation": {
+          "archive": "Nehru Archive",
+          "item": "In New Delhi: Public Meeting",
+          "date": "11 November 1962",
+          "url": "https://nehruarchive.in/documents/in-new-delhi-public-meeting-11-november-1962-536yq"
+        },
+        "verify": false,
+        "pending": true,
+        "pendingNote": "Excerpt not copied: the site shows a 'verify you are human' check. See MEDIA_TODO.md."
+      }
+    ]
+  },
+  "classified": {
+    "usa": {
+      "title": "TOP SECRET: what the President knew on 18 October",
+      "text": "Code word for this file: {{CODEWORD}}\n\nWhen Soviet Foreign Minister Gromyko met the President on 18 October, the President already had evidence of offensive missiles in Cuba, and said nothing.",
+      "item": {
+        "id": "r4-usa-gromyko",
+        "title": "Kennedy and Gromyko, 18 October 1962",
+        "type": "text",
+        "file": null,
+        "excerpt": "Soviet Foreign Minister Gromyko conferred with President Kennedy in Washington on 18 October, saying that he had been instructed to make it clear once again ... that Soviet assistance to Cuba \"pursued solely the purpose of contributing to the defense capabilities of Cuba\" ... At that very moment, the President already had strong evidence that Soviet offensive missiles were, in fact, in Cuba. He did not reveal this information to Gromyko, nor did he give any hint of the startling knowledge to which he had been awakened two mornings earlier.",
+        "citation": {
+          "archive": "U.S. Naval Institute Proceedings",
+          "item": "J. C. Pedersen, \"Soviet Reporting of the Cuban Crisis\"",
+          "date": "October 1965",
+          "url": "https://www.usni.org/magazines/proceedings/1965/october/soviet-reporting-cuban-crisis"
+        },
+        "verify": false
+      },
+      "noCodeWord": {
+        "title": "EYES ONLY (no code word): Robert Kennedy and Ambassador Dobrynin, 27 October",
+        "text": "Robert Kennedy told Ambassador Dobrynin there could be \"no deal\" on the American missiles in Turkey. A sentence crossed out of his report tells a more careful story.",
+        "item": {
+          "id": "r4-usa-turkey",
+          "title": "Letter From Attorney General Kennedy to Secretary of State Rusk",
+          "type": "text",
+          "file": null,
+          "excerpt": "He then asked me about Khrushchev's other proposal dealing with the removal of the missiles from Turkey. I replied that there could be no quid pro quo—no deal of this kind could be made. ... [Footnote:] The following typed sentence at the end of this paragraph was crossed out: \"If some time elapsed—and per your instructions, I mentioned four or five months—I said I was sure that these matters could be resolved satisfactory.\"",
+          "citation": {
+            "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+            "item": "Doc. 96, Letter From Attorney General Kennedy to Secretary of State Rusk (meeting of 27 Oct 1962)",
+            "date": "30 October 1962",
+            "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+          },
+          "verify": false
+        }
+      },
+      "codeWordHash": "7595e6b23236d3c09ff2dc37f55583abd38bee9e6eaa5856989bf26ce31a4d9a",
+      "verify": false
+    },
+    "ussr": {
+      "title": "TOP SECRET: the Chairman's reply, to be broadcast on Moscow radio",
+      "text": "Code word for this file: {{CODEWORD}}\n\nMoscow will dismantle the weapons the Americans call offensive and send them back to the Soviet Union. The message goes out over Moscow radio at 5 p.m., ten minutes before a copy reaches the US Embassy.",
+      "item": {
+        "id": "r4-ussr-k28",
+        "title": "Message From Chairman Khrushchev to President Kennedy",
+        "type": "text",
+        "file": null,
+        "excerpt": "In order to eliminate as rapidly as possible the conflict which endangers the cause of peace, to give an assurance to all people who crave peace, and to reassure the American people, who, I am certain, also want peace, as do the people of the Soviet Union, the Soviet Government, in addition to earlier instructions on the discontinuation of further work on weapons construction sites, has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union. ... [Source note:] According to a footnote in the Bulletin this message was broadcast over Moscow radio at 5 p.m. and a copy delivered to the Embassy in Moscow at 5:10.",
+        "citation": {
+          "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+          "item": "Doc. 102, Message From Chairman Khrushchev to President Kennedy",
+          "date": "28 October 1962",
+          "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+        },
+        "verify": false
+      },
+      "noCodeWord": {
+        "title": "EYES ONLY (no code word): the Turkey missiles",
+        "text": "Robert Kennedy told Ambassador Dobrynin there could be \"no deal\" on the American missiles in Turkey. A sentence crossed out of his report of the meeting tells a more careful story. Nobody can expose this: there is no code word.",
+        "item": {
+          "id": "r4-ussr-turkey",
+          "title": "Letter From Attorney General Kennedy to Secretary of State Rusk",
+          "type": "text",
+          "file": null,
+          "excerpt": "He then asked me about Khrushchev's other proposal dealing with the removal of the missiles from Turkey. I replied that there could be no quid pro quo—no deal of this kind could be made. ... [Footnote:] The following typed sentence at the end of this paragraph was crossed out: \"If some time elapsed—and per your instructions, I mentioned four or five months—I said I was sure that these matters could be resolved satisfactory.\"",
+          "citation": {
+            "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+            "item": "Doc. 96, Letter From Attorney General Kennedy to Secretary of State Rusk (meeting of 27 Oct 1962)",
+            "date": "30 October 1962",
+            "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+          },
+          "verify": false
+        }
+      },
+      "codeWordHash": "0a25d3636bd31eb9b6d91c32898c47ffeb2f7d6a2089306f4e4b7c12f4f5a47c",
+      "verify": false
+    }
+  },
+  "aidOffers": {
+    "usa": {
+      "title": "US offer: food aid (PL-480)",
+      "text": "Summary: The United States offers to sell India American wheat and rice under Public Law 480 (P.L. 480).",
+      "citation": {
+        "archive": "Office of the Historian, FRUS 1958-60 vol. XV",
+        "item": "Doc. 257, Editorial Note (US-India P.L. 480 agreement signed May 4, 1960)",
+        "date": "May 4, 1960",
+        "url": "https://history.state.gov/historicaldocuments/frus1958-60v15/d257"
+      },
+      "verify": true,
+      "verifyNote": "The source is one agreement, signed 4 May 1960. It is used as the example in every round, including Round 1 (1957). Other PL-480 dates and amounts for India are not checked."
+    },
+    "ussr": {
+      "title": "Soviet offer: help with heavy industry",
+      "text": "Summary: The Soviet Union offers help to build heavy industry, like the Soviet-built steel plant at Bhilai.",
+      "citation": null,
+      "verify": true,
+      "verifyNote": "Bhilai: no primary source opened yet (Indian parliament library site did not respond). Check dates and amounts before presenting as fact."
+    }
+  },
+  "question": {
+    "usa": "Kennedy names cities from Hudson Bay to Lima. Why list so many places?",
+    "ussr": "Pravda printed \"HANDS OFF CUBA!\" but never mentioned the missiles. Which technique is that?",
+    "india": "While the world watched Cuba, India was fighting China. What did Pravda's view of China's offer tell India about Soviet friendship?"
+  },
+  "whatHappened": {
+    "text": "Summary: On 28 October Khrushchev's message, broadcast over Moscow radio, said the weapons in Cuba would be dismantled and returned to the Soviet Union. Robert Kennedy told Ambassador Dobrynin there could be \"no quid pro quo\" on the American missiles in Turkey, yet a sentence crossed out of his report mentions \"four or five months\". Meanwhile Indian troops were in retreat in the border war with China, and Pravda called China's ceasefire offer reasonable.",
+    "item": {
+      "id": "r4-wh-k28",
+      "title": "Message From Chairman Khrushchev to President Kennedy",
+      "type": "text",
+      "file": null,
+      "excerpt": "the Soviet Government, in addition to earlier instructions on the discontinuation of further work on weapons construction sites, has given a new order to dismantle the arms which you described as offensive, and to crate and return them to the Soviet Union.",
+      "citation": {
+        "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+        "item": "Doc. 102",
+        "date": "28 October 1962",
+        "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d102"
+      },
+      "verify": false
+    },
+    "citations": [
+      {
+        "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+        "item": "Doc. 96 (Turkey: 'no quid pro quo' and the crossed-out sentence)",
+        "date": "30 October 1962",
+        "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+      },
+      {
+        "archive": "Office of the Historian, FRUS 1961-63 vol. XIX",
+        "item": "Doc. 181 (India-China war, Pravda)",
+        "date": "26 October 1962",
+        "url": "https://history.state.gov/historicaldocuments/frus1961-63v19/d181"
+      }
+    ],
+    "verify": true,
+    "verifyNote": "The brief says the Turkey deal 'stayed secret for decades'. No opened source states when it became public."
+  },
+  "debrief": {
+    "turkey": "Summary: Robert Kennedy's report says he told Ambassador Dobrynin there could be \"no quid pro quo\" on the American missiles in Turkey. A sentence crossed out of his report says he mentioned \"four or five months\". This was in both superpowers' Classified files with no code word, so no one could expose it during the game.",
+    "turkeyCitation": {
+      "archive": "Office of the Historian, FRUS 1961-63 vol. XI",
+      "item": "Doc. 96, Letter From Attorney General Kennedy to Secretary of State Rusk",
+      "date": "30 October 1962",
+      "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96"
+    }
+  }
+}

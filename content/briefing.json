@@ -1,0 +1,38 @@
+{
+  "title": "Opening briefing: India between the blocs",
+  "summary": "Summary: In the 1950s Prime Minister Jawaharlal Nehru kept India out of military pacts and criticized both sides in the Cold War (Michigan State News, 1958).",
+  "items": [
+    {
+      "id": "b-idm-1955",
+      "title": "Soviet Will Help India Develop A-Energy",
+      "type": "image",
+      "file": "media/india/briefing-indian-daily-mail-1955-11-21.jpg",
+      "excerpt": null,
+      "citation": {
+        "archive": "NewspaperSG, National Library Board, Singapore",
+        "item": "Indian Daily Mail, p. 1, \"Soviet Will Help India Develop A-Energy\"",
+        "date": "21 November 1955",
+        "url": "https://eresources.nlb.gov.sg/newspapers/digitised/article/indiandailymail19551121-1.2.2"
+      },
+      "verify": false,
+      "pending": true,
+      "pendingNote": "Site requires accepting its terms of use before viewing. Download by hand: see MEDIA_TODO.md."
+    },
+    {
+      "id": "b-msu-1958",
+      "title": "Nehru's 'No' Approach Key to India's Progress",
+      "type": "image",
+      "file": "media/india/briefing-michigan-state-news-1958-07-17.jpg",
+      "excerpt": "NEW DELHI (AP)—Prime Minister Jawaharlal Neh[ru] recently was asked by a newsman to explain his \"th[ird] position\" between East and West in the Cold War. ... \"The 'third position' is a negative one,\" he said. \"It represents abstaining from a positive movement.\" ... He is against military pacts. He is against foreign bases. He is against hydrogen bomb tests. He is against repression of lesser Communist states, either by military or ideological methods. He is against the Cold War and all its manifestations and criticizes both sides for waging it. At one time or another, this has earned Nehru the anger of both East and West.",
+      "citation": {
+        "archive": "Michigan State University Libraries, Digital Collections (State News archive)",
+        "item": "Michigan State News, p. 2, \"Nehru's 'No' Approach Key to India's Progress\" (AP, by Watson Sims)",
+        "date": "17 July 1958",
+        "url": "https://archive.lib.msu.edu/DMC/state_news/1958/state_news_19580717.pdf"
+      },
+      "verify": false,
+      "alt": "Newspaper column with a drawing of Nehru",
+      "excerptNote": "Retyped from the scan. Letters in [brackets] are cut off at the page edge of the scan."
+    }
+  ]
+}

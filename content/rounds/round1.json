@@ -1,0 +1,170 @@
+{
+  "n": 1,
+  "title": "Sputnik",
+  "date": "October 1957",
+  "tutorial": true,
+  "newsflash": "Summary: On 5 October 1957 the Soviet news agency TASS announces that the USSR has launched the first artificial satellite in the world. Its two radio transmitters send signals that ham radio operators can receive.",
+  "newsflashCitation": {
+    "archive": "Seventeen Moments in Soviet History (University of Illinois)",
+    "item": "TASS, Announcement of Sputnik Launch (Pravda, 5 Oct 1957, p. 1)",
+    "date": "5 October 1957",
+    "url": "https://seventeenmoments.web.illinois.edu/1956-2/launch-of-sputnik/launch-of-sputnik-texts/sputnik-launch/"
+  },
+  "archive": {
+    "usa": [
+      {
+        "id": "r1-usa-suntimes",
+        "title": "Russia Launches Earth Satellite",
+        "type": "image",
+        "file": "media/usa/r1-suntimes.png",
+        "excerpt": null,
+        "citation": {
+          "archive": "Chicago Daily Sun-Times (group's scan)",
+          "item": "Front page, \"Russia Launches Earth Satellite\"",
+          "date": "5 October 1957",
+          "url": null
+        },
+        "verify": true,
+        "pending": true,
+        "pendingNote": "The group provides this scan. Headline retyped from the group's description; check it against the scan. URL still needed for the citation.",
+        "small": true
+      },
+      {
+        "id": "r1-usa-newsreel",
+        "title": "New Moon: Reds Launch First Space Satellite (Universal Newsreel)",
+        "type": "video",
+        "excerpt": "REDS LAUNCH FIRST SPACE SATELLITE - Moscow earns the scientific glory for mankind's first stride into outer space. Animated films graphically show how a mighty three-stage rocket placed an artificial moon into an orbit around the earth–a feat that occasions Western re-appraisal of Red missile progress.",
+        "citation": {
+          "archive": "National Archives (via DocsTeach)",
+          "item": "The Launch of Sputnik 1, Universal Newsreel Vol. 30, Release 82, NAID 234274129",
+          "date": "7 October 1957",
+          "url": "https://docsteach.org/document/launch-sputnik/"
+        },
+        "verify": false,
+        "excerptNote": "Excerpt is the original release sheet description, from the National Archives catalog record https://catalog.archives.gov/id/234274129.",
+        "transcript": "To carry the man-made moon to its orbit, a three-stage rocket is required, a 72-footer that will reach five miles a second. It will be launched from Patrick Air Force Base, Florida. [unclear] into the Caribbean. Above the atmosphere, the nose cone is [unclear], then the second stage is dropped, height 140 miles. A chain of radars [unclear] the moment the satellite is freed. Its momentum balanced against the pull of [unclear], with [unclear] checking for variations that will give [unclear] space [unclear].",
+        "transcriptNote": "DRAFT: machine transcript (Whisper base.en), not yet checked by a person. [unclear] marks words the machine could not hear reliably. See MEDIA_TODO.md.",
+        "clipNote": "Clip: 0:07 to 0:55 of the National Archives file un-un-v30-r82-s1-2.mp4 (the Sputnik story only).",
+        "rights": "National Archives catalog: 'Restricted - Possibly' (copyright). Group decision (15 Dec 2026): show a still and link to the National Archives copy; the video file is not published.",
+        "external": {
+          "url": "https://catalog.archives.gov/id/234274129",
+          "label": "Watch the newsreel at the National Archives",
+          "still": "media/usa/r1-sputnik-newsreel-poster.jpg",
+          "stillAlt": "Still frame from the Universal Newsreel story on Sputnik, October 1957",
+          "note": "Not stored on this website: the rights for a public site are not cleared. The link opens the archive's own copy in a new tab. Our classroom clip was 0:07 to 0:55 of the archive's file."
+        }
+      }
+    ],
+    "ussr": [
+      {
+        "id": "r1-ussr-tass",
+        "title": "TASS announcement of the launch of Sputnik",
+        "type": "text",
+        "file": null,
+        "excerpt": "As a result of this great intensive labor of scientific research institutes and design offices the first artificial satellite in the world was created. On 5 October 1957, in the USSR, a successful launch of the first satellite was carried out. According to preliminary data, the rocket imparted to the satellite the necessary orbital speed of nearly 8,000 meters per second. ... Artificial satellites of the earth pave the way to interplanetary travel, and apparently our contemporaries are fated to be witnesses to the fact that liberated and politically conscious labor of the people of the new socialist society makes reality of the most daring dreams of mankind.",
+        "citation": {
+          "archive": "Seventeen Moments in Soviet History (University of Illinois)",
+          "item": "TASS, Announcement of Sputnik Launch; original source Pravda, 5 October 1957, p. 1 (English translation from V. Wozniuk, ed., Understanding Soviet Foreign Policy, 1990, p. 144)",
+          "date": "5 October 1957",
+          "url": "https://seventeenmoments.web.illinois.edu/1956-2/launch-of-sputnik/launch-of-sputnik-texts/sputnik-launch/"
+        },
+        "verify": true,
+        "verifyNote": "This translation dates the launch 5 October 1957; the National Archives (DocsTeach NDEA record) says October 4, 1957. The quote is kept as printed."
+      }
+    ],
+    "india": [
+      {
+        "id": "r1-india-poster",
+        "title": "\"Indians and Russians are brothers!\" (Hindi Rusi bhai-bhai)",
+        "type": "image",
+        "excerpt": "Soviet poster dedicated to the friendship between the USSR and India. Caption reads (in Russian and Hindi), \"Индийцы и русские -- братья! / Indiitsy i russkie -- brat'ia\", meaning, \"Indians and Russians are brothers\".",
+        "citation": {
+          "archive": "USC Digital Library via Calisphere",
+          "item": "Indiitsy i russkie--brat'ia! (Индийцы и русские--братья!), S. M. Zabaluev, IZOGIZ, Moscow",
+          "date": "1956",
+          "url": "https://calisphere.org/item/517a35369f3e6da7c9277b1e2c622aa3/"
+        },
+        "verify": false,
+        "alt": "Soviet poster: a Russian man and an Indian man hold hands in front of Soviet and Indian flags",
+        "excerptNote": "Excerpt is the catalogue description on Calisphere.",
+        "rights": "Rights contact listed: Library of the Ukrainian Evangelical Theological Seminary. Group decision (15 Dec 2026): not published here; description and link to the archive.",
+        "external": {
+          "url": "https://calisphere.org/item/517a35369f3e6da7c9277b1e2c622aa3/",
+          "label": "See the poster at Calisphere (USC Digital Library)",
+          "note": "Not stored on this website: the rights for a public site are not cleared. The link opens the archive's own copy in a new tab."
+        },
+        "summary": "A Russian man and an Indian man hold hands in front of Soviet and Indian flags."
+      },
+      {
+        "id": "r1-india-nehru",
+        "title": "Nehru: \"The Difficulties of an Advancing Economy\" (Lok Sabha)",
+        "type": "text",
+        "file": null,
+        "excerpt": null,
+        "citation": {
+          "archive": "Nehru Archive (Selected Works of Jawaharlal Nehru, 2nd series, vol. 40, pp. 69-83)",
+          "item": "The Difficulties of an Advancing Economy",
+          "date": "20 November 1957",
+          "url": "https://nehruarchive.in/documents/the-difficulties-of-an-advancing-economy-20-november-1957-2qnjg"
+        },
+        "verify": false,
+        "pending": true,
+        "pendingNote": "Excerpt not copied: the site shows a 'verify you are human' check. See MEDIA_TODO.md."
+      }
+    ]
+  },
+  "classified": null,
+  "aidOffers": {
+    "usa": {
+      "title": "US offer: food aid (PL-480)",
+      "text": "Summary: The United States offers to sell India American wheat and rice under Public Law 480 (P.L. 480).",
+      "citation": {
+        "archive": "Office of the Historian, FRUS 1958-60 vol. XV",
+        "item": "Doc. 257, Editorial Note (US-India P.L. 480 agreement signed May 4, 1960)",
+        "date": "May 4, 1960",
+        "url": "https://history.state.gov/historicaldocuments/frus1958-60v15/d257"
+      },
+      "verify": true,
+      "verifyNote": "The source is one agreement, signed 4 May 1960. It is used as the example in every round, including Round 1 (1957). Other PL-480 dates and amounts for India are not checked."
+    },
+    "ussr": {
+      "title": "Soviet offer: help with heavy industry",
+      "text": "Summary: The Soviet Union offers help to build heavy industry, like the Soviet-built steel plant at Bhilai.",
+      "citation": null,
+      "verify": true,
+      "verifyNote": "Bhilai: no primary source opened yet (Indian parliament library site did not respond). Check dates and amounts before presenting as fact."
+    }
+  },
+  "question": {
+    "usa": "The newsreel speaks of a \"Western re-appraisal of Red missile progress\". Why would a satellite make Americans worry about missiles?",
+    "ussr": "The TASS announcement ends by praising \"the new socialist society\". Who is that message really for?",
+    "india": "Why is this poster in both Russian and Hindi? Who is the audience?"
+  },
+  "whatHappened": {
+    "text": "Summary: The United States launched its first satellite, Explorer 1, on 31 January 1958. Congress created NASA (from 1 October 1958) and passed the National Defense Education Act, which President Eisenhower signed on 2 September 1958.",
+    "item": {
+      "id": "r1-wh-ndea",
+      "title": "National Defense Education Act of 1958",
+      "type": "text",
+      "file": null,
+      "excerpt": "On October 4, 1957, the Soviet Union placed the artificial satellite Sputnik I into ... defense had been compromised by inadequate science education in the public schools. As a result, Congress passed the National Defense Education Act, which President Eisenhower signed on September 2, 1958.",
+      "citation": {
+        "archive": "National Archives (via DocsTeach)",
+        "item": "Act of September 2, 1958 (National Defense Education Act), Public Law 85-864, NAID 299869",
+        "date": "2 September 1958",
+        "url": "https://docsteach.org/document/act-of-september-2-1958-national-defense-and-educational-act-of-1958-public-law-85864-72-stat-1580-to-strenghten-the-national-defense-and-to-assist-in-the-expansion-and-improvement-of-educational-prog/"
+      },
+      "verify": false,
+      "excerptNote": "Excerpt is the DocsTeach description. The '...' marks text missing from the page itself."
+    },
+    "citations": [
+      {
+        "archive": "National Archives (via DocsTeach)",
+        "item": "The Launch of Sputnik 1, description (\"On January 31, 1958, the United States launched its first satellite, Explorer 1\"; NASA from October 1, 1958)",
+        "date": "7 October 1957",
+        "url": "https://docsteach.org/document/launch-sputnik/"
+      }
+    ],
+    "verify": false
+  }
+}

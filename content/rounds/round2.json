@@ -1,0 +1,196 @@
+{
+  "n": 2,
+  "title": "U-2 incident",
+  "date": "May 1960",
+  "newsflash": "Summary: On 1 May 1960 an American U-2 plane is shot down over the Soviet Union. On 5 May NASA says one of its U-2 research planes is missing near Lake Van, Turkey, after the pilot reported oxygen difficulties. A summit in Paris is about to open.",
+  "newsflashCitation": {
+    "archive": "Office of the Historian; Eisenhower Presidential Library",
+    "item": "U-2 Overflights and the Capture of Francis Gary Powers, 1960; NASA press release, 5 May 1960 (NAID 12009392)",
+    "date": "1960",
+    "url": "https://history.state.gov/milestones/1953-1960/u2-incident"
+  },
+  "archive": {
+    "usa": [
+      {
+        "id": "r2-usa-nasa",
+        "title": "NASA press release on missing U.S. plane",
+        "type": "image",
+        "file": "media/usa/r2-nasa-press-release-p1.jpg",
+        "excerpt": "One of NASA'S U-2 Research Airplanes, in use since 1956 in a continuing program to study gust-meteorological conditions found at high altitude, has been missing since about 9 o'clock Sunday morning, (local time) when its pilot reported he was having oxygen difficulties over the Lake Van, Turkey area. ... The pilot, as are all pilots used on NASA's program of upper atmosphere research with the U-2 airplane, is a civilian employed by the Lockheed Aircraft Corporation, builders of the airplane.",
+        "citation": {
+          "archive": "Eisenhower Presidential Library",
+          "item": "National Aeronautics and Space Administration press release concerning missing U-2 airplane (Christian Herter Papers, Box 20, U-2 (1); NAID 12009392)",
+          "date": "5 May 1960",
+          "url": "https://www.eisenhowerlibrary.gov/research/online-documents/u-2-spy-plane-incident"
+        },
+        "verify": false,
+        "alt": "Typed NASA press release, page 1"
+      },
+      {
+        "id": "r2-usa-springfield",
+        "title": "Springfield Republican front page",
+        "type": "image",
+        "file": "media/usa/r2-springfield-republican.jpg",
+        "excerpt": null,
+        "citation": {
+          "archive": "Springfield Republican (group's image)",
+          "item": "Front page",
+          "date": "8 May 1960",
+          "url": null
+        },
+        "verify": false,
+        "pending": true,
+        "pendingNote": "The group provides this image. Cite the newspaper and date, not the shop. URL still needed for the citation (an archive or library copy)."
+      }
+    ],
+    "ussr": [
+      {
+        "id": "r2-ussr-note",
+        "title": "Soviet note to the United States (US Embassy translation)",
+        "type": "image",
+        "file": "media/ussr/r2-soviet-note-10may1960-p1.jpg",
+        "excerpt": "ON MAY 1 OF THIS YEAR AT 5 HOURS 36 MINUTES MOSCOW TIME A MILITARY AIRCRAFT VIOLATED BOUNDARY USSR AND INTRUDED ACROSS BORDERS OF SOVIET UNION FOR DISTANCE OF MORE THAN 2,000 KILOMETERS. GOVT USSR NATURALLY COULD NOT LEAVE UNPUNISHED SUCH A FLAGRANT VIOLATION OF SOVIET STATE BOUNDARIES. ... PILOT POWERS, ABOUT WHOSE FATE EMB OF USA INQUIRED IN ITS NOTE OF MAY 6, IS ALIVE AND, AS INDICATED IN AFOREMENTIONED SPEECH OF CHAIRMAN OF USSR COUNCIL OF MINISTERS N. S. KHRUSHCHEV, WILL BE BROUGHT TO ACCOUNT UNDER LAWS OF SOV STATE.",
+        "citation": {
+          "archive": "Eisenhower Presidential Library",
+          "item": "State Department telegram from American Embassy in Moscow transmitting translation of Soviet note concerning U-2 plane (Christian Herter Papers, Box 20, U-2 (1); NAID 594523)",
+          "date": "10 May 1960",
+          "url": "https://www.eisenhowerlibrary.gov/research/online-documents/u-2-spy-plane-incident"
+        },
+        "verify": false,
+        "alt": "Typed State Department telegram, page 1"
+      }
+    ],
+    "india": [
+      {
+        "id": "r2-india-hook",
+        "title": "Where did the U-2 fly from?",
+        "type": "text",
+        "file": null,
+        "excerpt": "ON FLIGHT MAP TAKEN FROM HIM THERE WAS CLEARLY AND ACCURATELY MARKED ENTIRE ROUTE HE WAS ASSIGNED AFTER TAKE OFF FROM CITY OF ADADN [sic] (TURKEY): PESHAWAR (PAKISTAN)- THE URAL SEA-SVERDLOVSK-ARCHANGEL-MURMANSK, FOLLOWED BY A LANDING AT NORWEGIAN AIRFIELD AT BUDE.",
+        "citation": {
+          "archive": "Eisenhower Presidential Library",
+          "item": "State Department telegram transmitting translation of Soviet note concerning U-2 plane, p. 2 (NAID 594523)",
+          "date": "10 May 1960",
+          "url": "https://www.eisenhowerlibrary.gov/research/online-documents/u-2-spy-plane-incident"
+        },
+        "verify": true,
+        "verifyNote": "This is the Soviet note's account of the route. That Powers took off from Peshawar, and that Khrushchev then threatened Peshawar, are not yet checked in a primary source."
+      },
+      {
+        "id": "r2-india-nehru",
+        "title": "Nehru: \"To Chief Ministers: International Affairs\"",
+        "type": "text",
+        "file": null,
+        "excerpt": null,
+        "citation": {
+          "archive": "Nehru Archive (SWJN vol. 61, pp. 1-8)",
+          "item": "To Chief Ministers: International Affairs",
+          "date": "8 June 1960",
+          "url": "https://nehruarchive.in/documents/to-chief-ministers-international-affairs-8-june-1960-gpp81"
+        },
+        "verify": false,
+        "pending": true,
+        "pendingNote": "Excerpt not copied: the site shows a 'verify you are human' check. See MEDIA_TODO.md."
+      }
+    ]
+  },
+  "classified": {
+    "usa": {
+      "title": "TOP SECRET: cover plan for the downed U-2",
+      "text": "Code word for this file: {{CODEWORD}}\n\nThe U-2 was not a NASA weather plane. Its pilot, Francis Gary Powers, flew for the CIA. On 2 May, Washington wrote a cover story for the press. Washington did not know that the Soviets had captured the pilot.",
+      "item": {
+        "id": "r2-usa-cover",
+        "title": "Cover plan to be used for downed U-2 flight",
+        "type": "image",
+        "file": "media/usa/r2-classified-cover-plan.jpg",
+        "excerpt": "Following is cover plan to be implemented immediately: \"U-2 aircraft was on weather mission originating Adana, Turkey. Purpose was study of clear air turbulence. During flight in Southeast Turkey, pilot reported he had oxygen difficulties. This last word heard at 0700Z over emergency frequency. U-2 aircraft did not land Adana as planned and it can only be assumed is now down. A search effort is under way in Lake Van area.\" FYI normal procedures for search for aircraft will be initiated by Adana Base Commander and initial press release will be from Adana. Pilot's name being withheld pending notification of next of kin.",
+        "citation": {
+          "archive": "Eisenhower Presidential Library",
+          "item": "Cover plan to be used for downed U-2 flight (the U.S. did not know that the Soviets had the captured U.S. pilot) [Office of the Staff Secretary, Subject Series, Alphabetical Subseries, Box 15, Intelligence Matters (14); NAID 594364]",
+          "date": "2 May 1960",
+          "url": "https://www.eisenhowerlibrary.gov/research/online-documents/u-2-spy-plane-incident"
+        },
+        "verify": false,
+        "alt": "Typed TOP SECRET cover plan"
+      },
+      "sources": [
+        {
+          "archive": "Office of the Historian",
+          "item": "U-2 Overflights and the Capture of Francis Gary Powers, 1960 (\"CIA pilot Francis Gary Powers\")",
+          "date": "1960",
+          "url": "https://history.state.gov/milestones/1953-1960/u2-incident"
+        }
+      ],
+      "codeWordHash": "bf6f9aae5d4cc035e4aab5f6ddaaafe0457fbb55d1b3f32fb193d7bb1895565f",
+      "verify": false
+    },
+    "ussr": {
+      "title": "SECRET: what Moscow is not saying yet",
+      "text": "Code word for this file: {{CODEWORD}}\n\nThe pilot is alive and in Soviet hands, and the plane was recovered mostly intact. Khrushchev did not reveal this until 7 May, after Washington had told its weather-plane story. This file also holds a photo of U-2 wreckage that the US National Archives titles a faked Soviet photo.",
+      "item": {
+        "id": "r2-ussr-photo",
+        "title": "Faked Soviet Photo to Show Complete Destruction of U-2 Plane",
+        "type": "image",
+        "file": "media/ussr/r2-u2-wreckage-photo.jpg",
+        "excerpt": "The Soviet Union quickly recovered the wreckage and captured Captain Powers. Premier Nikita Khrushchev announced that the Soviet Union had shot down a spy plane flying over its airspace. ... Later, on May 7, 1960, Khrushchev revealed that not only did they have the plane, mostly intact, but also that the pilot survived.",
+        "citation": {
+          "archive": "National Archives (via DocsTeach); Dwight D. Eisenhower Library",
+          "item": "Photograph 79-5-28, Photograph of U-2 Wreckage, Gerald D. Morgan Records, NAID 594267",
+          "date": "1960",
+          "url": "https://www.docsteach.org/documents/document/fake-photo-u2-wreckage"
+        },
+        "verify": true,
+        "verifyNote": "DocsTeach titles this a faked Soviet photo; the National Archives catalog calls it 'Photograph of U-2 Wreckage'. How and when the photo was used is not checked.",
+        "excerptNote": "Excerpt is the DocsTeach description.",
+        "alt": "Black-and-white photo of aircraft wreckage"
+      },
+      "codeWordHash": "059371dbf9ad6d431c4027ade2b66ccc9d5999cb09b706cb99d23d191163d394",
+      "verify": true
+    }
+  },
+  "aidOffers": {
+    "usa": {
+      "title": "US offer: food aid (PL-480)",
+      "text": "Summary: The United States offers to sell India American wheat and rice under Public Law 480 (P.L. 480).",
+      "citation": {
+        "archive": "Office of the Historian, FRUS 1958-60 vol. XV",
+        "item": "Doc. 257, Editorial Note (US-India P.L. 480 agreement signed May 4, 1960)",
+        "date": "May 4, 1960",
+        "url": "https://history.state.gov/historicaldocuments/frus1958-60v15/d257"
+      },
+      "verify": true,
+      "verifyNote": "The source is one agreement, signed 4 May 1960. It is used as the example in every round, including Round 1 (1957). Other PL-480 dates and amounts for India are not checked."
+    },
+    "ussr": {
+      "title": "Soviet offer: help with heavy industry",
+      "text": "Summary: The Soviet Union offers help to build heavy industry, like the Soviet-built steel plant at Bhilai.",
+      "citation": null,
+      "verify": true,
+      "verifyNote": "Bhilai: no primary source opened yet (Indian parliament library site did not respond). Check dates and amounts before presenting as fact."
+    }
+  },
+  "question": {
+    "usa": "Compare the NASA press release with the secret cover plan. What was the public told, and why?",
+    "ussr": "The Soviet note says the pilot is alive. Why might Moscow have waited before telling the world?",
+    "india": "The Soviet note says the U-2's route passed Peshawar in Pakistan, India's neighbour. Why would that worry India?"
+  },
+  "whatHappened": {
+    "text": "Summary: On 7 May 1960 Khrushchev revealed that the pilot, Francis Gary Powers, was alive. The weather-plane story fell apart, and the Soviet delegation left Paris just as the summit was about to begin. Powers was later traded for a Soviet spy, Rudolf Abel, in February 1962.",
+    "item": {
+      "id": "r2-wh-milestone",
+      "title": "U-2 Overflights and the Capture of Francis Gary Powers, 1960",
+      "type": "text",
+      "file": null,
+      "excerpt": "On May 7, however, Khrushchev revealed that Powers was alive and uninjured, and clearly had not blacked out from oxygen deprivation. Moreover, the Soviets recovered the plane mostly intact, including the aerial camera system. It became instantly apparent that the weather survey story was a cover-up for a spy program. ... Eisenhower's refusal led the Soviet delegation to leave Paris just as the summit was about to begin.",
+      "citation": {
+        "archive": "Office of the Historian, U.S. Department of State",
+        "item": "Milestones: U-2 Overflights and the Capture of Francis Gary Powers, 1960",
+        "date": "1960",
+        "url": "https://history.state.gov/milestones/1953-1960/u2-incident"
+      },
+      "verify": false
+    },
+    "citations": [],
+    "verify": false
+  }
+}

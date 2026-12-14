@@ -1,0 +1,189 @@
+/* Base styles shared by every view. Original styling on top of 98.css frames. */
+:root {
+  --usa: #1f3f8f;
+  --ussr: #a3161a;
+  --india: #d06a00;
+  --india-2: #1d7a3a;
+  --desk: #2f4a43;
+  --paper: #f3ecd6;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --ok: #1a8f2e;
+  --warn: #a35b00;
+  --face: #c0c0c0;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --type: 'Special Elite', 'Courier New', monospace;
+  --crt: 'VT323', 'Courier New', monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--desk);
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+/* 98.css sets tiny bitmap-era sizes; make everything readable. */
+button, input, select, textarea, label, legend, .title-bar-text, .window, table { font-family: var(--sans); font-size: 15px; }
+.title-bar-text { font-size: 14px; letter-spacing: .02em; }
+button { min-height: 36px; min-width: 44px; padding: 4px 14px; }
+button.big { min-height: 48px; font-size: 17px; padding: 8px 18px; }
+button.primary { font-weight: 700; }
+input[type=text], input[type=number], select, textarea { font-size: 16px; } /* 16px stops iOS zoom on focus */
+input[type=text], textarea { width: 100%; padding: 6px 8px; height: auto; }
+textarea { resize: vertical; }
+select { height: 32px; }
+a { color: #0a3a9c; }
+h1, h2, h3, h4 { margin: .2em 0 .4em; }
+fieldset { margin: 0 0 10px; }
+.muted { color: var(--muted); font-size: .92em; }
+.warn { color: var(--warn); font-weight: 600; }
+.error { color: #b00; font-weight: 700; min-height: 1em; margin: 6px 0; }
+.typewriter { font-family: var(--type); line-height: 1.5; }
+.big-type { font-size: 1.25em; }
+.btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.spacer { flex: 1; }
+.window-body { margin: 10px; }
+
+/* Team badges */
+.badge { display: inline-block; padding: 1px 8px; color: #fff; font-weight: 700; border: 2px outset #ddd; font-size: .9em; letter-spacing: .04em; }
+.badge-usa { background: var(--usa); }
+.badge-ussr { background: var(--ussr); }
+.badge-india { background: linear-gradient(90deg, var(--india) 0 50%, var(--india-2) 50%); }
+
+/* Media cards */
+.media-card { background: #fff; border: 1px solid #888; padding: 10px; }
+.media-title { font-size: 1.05em; margin: 0 0 8px; }
+.media-img { display: block; max-width: 100%; max-height: 360px; margin: 0 auto 8px; image-rendering: auto; }
+.media-av { width: 100%; }
+.external-media { margin-bottom: 8px; }
+.archive-link { display: block; margin: 6px 0; padding: 12px 14px; min-height: 44px; border: 2px solid #000; background: #ffffe8; color: #000; font-weight: bold; text-align: center; text-decoration: none; }
+.archive-link:hover, .archive-link:focus-visible { background: #fff6b0; text-decoration: underline; }
+.media-card.small .media-img { max-height: 180px; }
+.media-missing {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 140px; padding: 12px; margin-bottom: 8px;
+  background: repeating-linear-gradient(45deg, #eee 0 10px, #e2e2e2 10px 20px);
+  border: 2px dashed #777; color: #333; font-family: var(--crt); font-size: 20px; word-break: break-all;
+}
+.media-card.small .media-missing { min-height: 80px; font-size: 17px; }
+.excerpt { margin: 8px 0; padding: 6px 10px; border-left: 4px solid #999; background: var(--paper); font-family: var(--type); font-size: .95em; }
+.cite { font-size: .8em; color: #333; margin: 6px 0 0; word-break: break-word; }
+.verify { color: var(--warn); font-weight: 700; }
+.media-label { display: inline-block; margin: 0 0 4px; padding: 1px 6px; border: 1px solid #555; font-size: .75em; text-transform: uppercase; letter-spacing: .04em; background: #eee; }
+.media-note { font-size: .78em; color: #444; margin: 4px 0 0; }
+.media-note.warn, .verify-note { color: var(--warn); }
+.translation { font-size: .9em; font-style: italic; margin: 4px 0; }
+.omission { margin-top: 6px; }
+.img-small { max-width: 220px; }
+.newsflash-cite, .wh-cite { font-size: .8em; }
+.classified-item { margin-top: 10px; }
+.no-codeword { margin-top: 14px; padding-top: 10px; border-top: 2px dashed #a00; }
+.briefing-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.transcript summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
+
+/* Influence meter */
+.meter { padding: 4px 4px 24px; }
+.meter-labels { display: flex; justify-content: space-between; font-weight: 700; font-size: .85em; margin-bottom: 4px; }
+.meter-labels .ussr { color: var(--ussr); }
+.meter-labels .usa { color: var(--usa); }
+.meter-labels .india { color: var(--india-2); }
+.meter-track { position: relative; height: 22px; background: linear-gradient(90deg, var(--ussr), #e6e0d0 50%, var(--usa)); box-shadow: inset 1px 1px #000, inset -1px -1px #fff; margin: 0 10px; }
+.meter-zone { position: absolute; top: 0; bottom: 0; border: 2px dashed var(--india-2); background: rgba(29,122,58,.12); }
+.meter-needle { position: absolute; top: -8px; bottom: -8px; width: 4px; margin-left: -2px; background: #000; transition: left .8s ease; }
+.meter-needle span { position: absolute; top: -22px; left: 50%; transform: translateX(-50%); background: #000; color: #fff; padding: 0 6px; font-weight: 700; font-size: 13px; }
+.meter .tick { position: absolute; top: 26px; transform: translateX(-50%); font-size: 11px; color: #333; }
+.meter.big .meter-track { height: 34px; }
+.meter.big .meter-needle span { font-size: 18px; top: -28px; }
+.meter.big .meter-labels { font-size: 1em; }
+.meter.big .tick { top: 38px; font-size: 13px; }
+.meter.big { padding-bottom: 30px; padding-top: 10px; }
+
+/* Stat bars */
+.stat { margin: 4px 0 8px; }
+.stat-label { display: flex; justify-content: space-between; font-size: .9em; }
+.stat-track { height: 14px; background: #fff; box-shadow: inset 1px 1px #000, inset -1px -1px #fff; }
+.stat-fill { height: 100%; background: #666; transition: width .6s ease; }
+.track-usa .stat-fill { background: var(--usa); }
+.track-ussr .stat-fill { background: var(--ussr); }
+.track-india .stat-fill { background: var(--india-2); }
+
+/* Countdown */
+.countdown { font-family: var(--crt); font-variant-numeric: tabular-nums; }
+.countdown.low { color: #d10; }
+.countdown.paused { opacity: .5; }
+
+/* Classified styling */
+.classified { position: relative; background: var(--paper); border: 1px solid #998; padding: 14px; }
+.stamp { display: inline-block; color: #b00; border: 3px solid #b00; padding: 2px 10px; font-family: var(--type); font-size: 1.1em; letter-spacing: .1em; transform: rotate(-4deg); margin-bottom: 8px; }
+
+/* Join */
+.join-page { min-height: 100%; display: grid; place-items: center; padding: 16px; }
+.join-window { width: min(520px, 100%); }
+.join-lead { font-family: var(--type); font-size: 1.1em; }
+.field-group { display: grid; gap: 6px; margin: 10px 0; }
+.code-input { font-family: var(--crt) !important; font-size: 28px !important; letter-spacing: .15em; text-transform: uppercase; }
+.choice-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 12px 0 4px; }
+.choice { min-height: 52px; white-space: normal; line-height: 1.2; }
+.choice[aria-selected=true] { box-shadow: inset -1px -1px #fff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf, inset 2px 2px grey; background: #e8e8e8; font-weight: 700; }
+.demo-note { font-size: .85em; color: var(--warn); }
+
+/* Loading CRT */
+.crt { position: fixed; inset: 0; background: #031; color: #6f6; display: grid; place-content: center; padding: 20px; }
+.crt-text { font-family: var(--crt); font-size: clamp(22px, 4vw, 40px); margin: 0; white-space: pre-wrap; text-shadow: 0 0 6px #3f3; }
+.crt-cursor { font-family: var(--crt); font-size: 30px; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* Dialogs */
+dialog.modal { padding: 0; border: none; background: transparent; max-width: min(760px, 95vw); }
+dialog.modal::backdrop { background: rgba(0,0,0,.55); }
+dialog.modal > form { text-align: right; margin-top: 6px; }
+.setup-table, .secret-table { border-collapse: collapse; width: 100%; background: #fff; }
+.setup-table th, .setup-table td, .secret-table th, .secret-table td { border: 1px solid #999; padding: 4px 8px; text-align: left; vertical-align: top; }
+
+/* Shared form pieces */
+.opt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px; }
+.opt-grid.three { grid-template-columns: repeat(3, 1fr); }
+.opt { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 8px; background: #fff; border: 1px solid #999; cursor: pointer; }
+.opt.disabled { opacity: .45; cursor: not-allowed; }
+.opt input { margin: 0; }
+.opt .cost { margin-left: auto; font-weight: 700; color: var(--muted); font-size: .9em; }
+/* 98.css draws its own checkbox/radio via label::before; give it room */
+.opt input[type=checkbox] + span, .opt input[type=radio] + span { margin-left: 0; }
+.cost-line { font-weight: 700; }
+.cost-line.over { color: #b00; }
+.result-lines { margin: 0; padding-left: 20px; }
+.result-lines li { margin: 4px 0; }
+.what-happened { background: var(--paper); border: 1px solid #998; padding: 10px; margin-top: 10px; }
+.toast { position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%); background: #000; color: #fff; padding: 10px 18px; font-weight: 700; z-index: 50; }
+.tabs { margin: 0; }
+.tab-window { margin-bottom: 10px; }
+.score-row { margin-bottom: 10px; }
+.campaign { font-family: var(--type); margin: 4px 0; }
+.aid-offer { background: #fff; border: 1px solid #999; padding: 8px; margin-bottom: 8px; }
+.aid-offer h4 { margin: 0 0 4px; }
+.fatal { margin: 40px auto; max-width: 600px; }
+
+/* Use real (bigger, accessible) checkboxes and radios instead of 98.css's
+   label-drawn ones: easier to tap on phones and work with any markup. */
+input[type=checkbox], input[type=radio] {
+  appearance: auto; -webkit-appearance: auto; opacity: 1; position: static;
+  width: 20px; height: 20px; flex: none; accent-color: #1b2f6b; margin: 0;
+}
+.opt:has(input:checked) { background: #fff7d6; border-color: #000; box-shadow: inset 0 0 0 1px #000; }
+.check { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
+
+/* 98.css makes labels inline-flex; long labels read better as blocks. */
+.report-form label, .field-group label, .expose label { display: block; line-height: 1.35; }
+/* 98.css tabs are tiny by default */
+menu.tabs li a { font-size: 15px; padding: 6px 14px; }
+.what-happened h3 { font-size: 1.15em; margin-top: 0; }
+
+.classified h3 { font-size: 20px; line-height: 1.25; margin: 6px 0; }
+.classified .media-card h3 { font-size: 16px; }

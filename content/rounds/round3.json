@@ -1,0 +1,183 @@
+{
+  "n": 3,
+  "title": "Berlin Wall",
+  "date": "August 1961",
+  "newsflash": "Summary: In August 1961 East Germany installs checkpoints on its borders, including the border to the Western sectors of Berlin. The East German government says the measures safeguard peace and follow a declaration of the Warsaw Pact governments.",
+  "newsflashCitation": {
+    "archive": "German History in Documents and Images (GHDI)",
+    "item": "The Communist Justification for the Division of Berlin (Neues Deutschland, 14 Aug 1961, p. 1)",
+    "date": "14 August 1961",
+    "url": "https://germanhistorydocs.org/two-germanies-1961-1989/the-communist-justification-for-the-division-of-berlin-august-14-1961"
+  },
+  "archive": {
+    "usa": [
+      {
+        "id": "r3-usa-bild",
+        "title": "Western press: \"Der Westen tut NICHTS!\" (Bild)",
+        "type": "text",
+        "file": null,
+        "excerpt": "„Der Westen tut NICHTS! Präsident Kennedy schweigt … Macmillan geht auf die Jagd … … und Adenauer schimpft auf Willy Brandt\", lautete die berühmt gewordene Schlagzeile, mit der das populäre Blatt am 16. August 1961 aufmachte.",
+        "citation": {
+          "archive": "Stiftung Bundeskanzler-Adenauer-Haus",
+          "item": "\"Der Mauerbau vor 50 Jahren: Warum Adenauer nicht sofort nach Berlin reiste?\" (Exponat des Monats), quoting Bild, 16 Aug 1961",
+          "date": "16 August 1961",
+          "url": "https://www.konrad-adenauer.de/media/Adenauer/Politikfelder/Ost-_und_Deutschlandpolitik/Bau_der_Berliner_Mauer_13._August_1961/Mauerbau1961_Schmied_StBkAH.pdf"
+        },
+        "verify": true,
+        "label": "Western press",
+        "translation": "Translation (ours): \"The West does NOTHING! President Kennedy is silent ... Macmillan goes hunting ... ... and Adenauer rails at Willy Brandt\", ran the famous headline with which the popular paper [Bild] opened on 16 August 1961.",
+        "verifyNote": "The spec asked for a WELT article on Axel Springer headlines. This is Bild (also an Axel Springer paper), quoted in a German foundation's paper. No WELT article opened yet."
+      }
+    ],
+    "ussr": [
+      {
+        "id": "r3-ussr-nd",
+        "title": "Neues Deutschland: \"Measures for the Protection of Peace ... Take Effect\"",
+        "type": "text",
+        "file": "media/ussr/r3-neues-deutschland-1961-08-14.jpg",
+        "excerpt": "According to plan and at the appointed hour, the measures for safeguarding peace and protecting the citizens of the GDR, as spelled out in the resolution of the GDR Council of Ministers and in accordance with the declaration of the governments of the states of the Warsaw Pact, took effect. ... All steps and measures necessary for the implementation went smoothly, thanks to the understanding and approval of the majority of the population of Berlin. Numerous Berliners expressed their agreement as early as Sunday morning.",
+        "citation": {
+          "archive": "German History in Documents and Images (German Historical Institute, Washington DC)",
+          "item": "\"Maßnahmen zum Schutz des Friedens und zur Sicherung der Deutschen Demokratischen Republik in Kraft,\" Neues Deutschland, p. 1 (English translation)",
+          "date": "14 August 1961",
+          "url": "https://germanhistorydocs.org/two-germanies-1961-1989/the-communist-justification-for-the-division-of-berlin-august-14-1961"
+        },
+        "verify": false,
+        "label": "East German press, Soviet-backed",
+        "pending": true,
+        "pendingNote": "Original page scan (ZEFYS, Berlin State Library) not downloaded yet: see MEDIA_TODO.md. The text excerpt works without it."
+      },
+      {
+        "id": "r3-ussr-brochure",
+        "title": "A 1962 Defense of the Berlin Wall (East German brochure in English)",
+        "type": "text",
+        "file": null,
+        "excerpt": "Newspapers, radio and television report daily about Berlin and West Berlin in many languages throughout the world. They often speak or write of a state frontier, or of a wall. It may be very difficult for you to form a valid picture from all these reports which frequently contradict each other. ... A glance at the map suffices: Berlin lies in the middle of the German Democratic Republic, exactly 180 kilometres (112.5 miles) to the east of its western frontier.",
+        "citation": {
+          "archive": "German Propaganda Archive, Calvin University",
+          "item": "A 1962 Defense of the Berlin Wall",
+          "date": "1962",
+          "url": "https://research.calvin.edu/german-propaganda-archive/wall.htm"
+        },
+        "verify": false,
+        "label": "East German press, Soviet-backed"
+      }
+    ],
+    "india": [
+      {
+        "id": "r3-india-nehru",
+        "title": "Nehru: \"To the Non-Aligned Conference\" (Belgrade)",
+        "type": "text",
+        "file": null,
+        "excerpt": null,
+        "citation": {
+          "archive": "Nehru Archive (SWJN vol. 71, pp. 632-643)",
+          "item": "To the Non-Aligned Conference",
+          "date": "2 September 1961 [VERIFY]",
+          "url": "https://nehruarchive.in/documents/to-the-non-aligned-conference-2-september-1961-yywoq"
+        },
+        "verify": true,
+        "pending": true,
+        "pendingNote": "Excerpt not copied: the site shows a 'verify you are human' check. See MEDIA_TODO.md.",
+        "verifyNote": "From the project brief: the archive page shows no date; 2 September 1961 comes from the link only. Page not opened yet (verify check)."
+      }
+    ]
+  },
+  "classified": {
+    "usa": {
+      "title": "SECRET: clandestine action in support of U.S. Berlin policy",
+      "text": "Code word for this file: {{CODEWORD}}\n\nIn March 1961, months before the border was closed, a secret US memo listed secret actions on Berlin that could not be traced to the United States, including actions to counter Communist propaganda.",
+      "item": {
+        "id": "r3-usa-clandestine",
+        "title": "Clandestine Action in Support of the U.S. Berlin Policy",
+        "type": "image",
+        "file": "media/usa/r3-classified-clandestine-action-1961.jpg",
+        "excerpt": "2. The clandestine actions to be considered in planning an effective response to Communist pressure on Berlin fall into six broad categories: a. actions designed to increase East German instability; b. actions designed to symbolize Western determination to remain in Berlin; ... d. actions designed to counteract Communist propaganda; ... 3. It will be immediately apparent that a good number of quite overt actions could be subsumed under these headings. We will deal only with the clandestine and non-U.S. attributable actions.",
+        "citation": {
+          "archive": "National Archives",
+          "item": "Clandestine Action in Support of the U.S. Berlin Policy, NAID 6035203 (The Berlin Crisis of 1961: Documents at the National Archives)",
+          "date": "23 March 1961",
+          "url": "https://www.archives.gov/research/foreign-policy/cold-war/1961-berlin-crisis/nara-documents.html"
+        },
+        "verify": false,
+        "alt": "Typed SECRET memo, page 1",
+        "excerptNote": "Retyped from the scan of page 1."
+      },
+      "codeWordHash": "dd39e9effae5d17e60a26fd832cfe318c78882d7319593ba417c882706abbe25",
+      "verify": false
+    },
+    "ussr": {
+      "title": "TOP SECRET: Khrushchev to Ulbricht, Moscow",
+      "text": "Code word for this file: {{CODEWORD}}\n\nOn 1 August 1961 Khrushchev told the East German leader, Walter Ulbricht, how to close the border around Berlin and how to explain it to the people.",
+      "item": {
+        "id": "r3-ussr-ironring",
+        "title": "Notes on the Conversation of Comrade N.S. Khrushchev with Comrade W. Ulbricht",
+        "type": "text",
+        "file": null,
+        "excerpt": "I have asked our ambassador to explain to you my thoughts that we should use the current tensions with the West and place an iron ring around Berlin. This will be easy to explain: we are threatened with war and we don't want spies sent into our midst. The Germans will understand this explanation. Then you can act in the interests of the Warsaw Pact and not just in your own interests. I think our troops should lay down the ring, but your troops should control it.",
+        "citation": {
+          "archive": "Wilson Center Digital Archive (hosted at digitalarchive.umd.edu)",
+          "item": "Notes on the Conversation of Comrade N.S. Khrushchev with Comrade W. Ulbricht on 1 August 1961 (RGANI, f. 52, op. 1, d. 557; trans. Hope M. Harrison, CWIHP e-Dossier No. 23)",
+          "date": "1 August 1961",
+          "url": "https://digitalarchive.umd.edu/document/notes-conversation-comrade-ns-khrushchev-comrade-w-ulbricht-1-august-1961"
+        },
+        "verify": false
+      },
+      "codeWordHash": "3fed87dcd7f37f674942aa1d3f9104dfdb40ebfe0aa6ec615fd53aaeb84e334d",
+      "verify": false
+    }
+  },
+  "aidOffers": {
+    "usa": {
+      "title": "US offer: food aid (PL-480)",
+      "text": "Summary: The United States offers to sell India American wheat and rice under Public Law 480 (P.L. 480).",
+      "citation": {
+        "archive": "Office of the Historian, FRUS 1958-60 vol. XV",
+        "item": "Doc. 257, Editorial Note (US-India P.L. 480 agreement signed May 4, 1960)",
+        "date": "May 4, 1960",
+        "url": "https://history.state.gov/historicaldocuments/frus1958-60v15/d257"
+      },
+      "verify": true,
+      "verifyNote": "The source is one agreement, signed 4 May 1960. It is used as the example in every round, including Round 1 (1957). Other PL-480 dates and amounts for India are not checked."
+    },
+    "ussr": {
+      "title": "Soviet offer: help with heavy industry",
+      "text": "Summary: The Soviet Union offers help to build heavy industry, like the Soviet-built steel plant at Bhilai.",
+      "citation": null,
+      "verify": true,
+      "verifyNote": "Bhilai: no primary source opened yet (Indian parliament library site did not respond). Check dates and amounts before presenting as fact."
+    }
+  },
+  "question": {
+    "usa": "Bild shouted \"The West does NOTHING!\". Who was the headline attacking, and how could Moscow use it?",
+    "ussr": "Neues Deutschland says most Berliners approved. What does the article leave out?",
+    "india": "How should a non-aligned country talk about a wall that divides a city?"
+  },
+  "whatHappened": {
+    "text": "Summary: East German media defended the Wall as an \"antifascist, protective wall\". The East German brochure itself reports that West Berlin's government compared it to a concentration camp. The same wall got two opposite names.",
+    "item": {
+      "id": "r3-wh-brochure",
+      "title": "A 1962 Defense of the Berlin Wall: \"Who is walled in?\"",
+      "type": "text",
+      "file": null,
+      "excerpt": "According to the exceedingly intelligent explanations of the West Berlin Senate we have walled ourselves in and are living in a concentration camp. But in that case why are the gentlemen so excited? Obviously, because in reality their espionage centres, their revanchist radio stations, their fascist solders' [sic] associations, their youth poisoners, and their currency racketeers have been walled in. They are excited because we have erected the wall as an antifascist, protective wall against them.",
+      "citation": {
+        "archive": "German Propaganda Archive, Calvin University",
+        "item": "A 1962 Defense of the Berlin Wall, 6th Consideration",
+        "date": "1962",
+        "url": "https://research.calvin.edu/german-propaganda-archive/wall.htm"
+      },
+      "verify": false
+    },
+    "citations": [
+      {
+        "archive": "German History in Documents and Images",
+        "item": "The Communist Justification for the Division of Berlin",
+        "date": "14 August 1961",
+        "url": "https://germanhistorydocs.org/two-germanies-1961-1989/the-communist-justification-for-the-division-of-berlin-august-14-1961"
+      }
+    ],
+    "verify": true,
+    "verifyNote": "The spec's wording ('Anti-Fascist Protection Rampart' vs 'prison wall') is not in the sources opened. The card uses the words the sources actually contain."
+  }
+}

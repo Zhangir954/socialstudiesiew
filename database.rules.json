@@ -1,0 +1,268 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "games": {
+      "$room": {
+        ".write": "(!data.exists()) && (auth != null) && (newData.child('hostLock/uid').val() === auth.uid) && (newData.child('hostKeys/' + newData.child('hostClaims/' + auth.uid).val()).exists())",
+        ".read": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+        ".validate": "$room.matches(/^[A-Z]{4}$/)",
+        "createdAt": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "hostLock": {
+          ".read": "auth != null",
+          ".write": "(newData.child('uid').val() === auth.uid) && ((data.child('uid').val() === auth.uid) || (newData.parent().child('hostClaims/' + auth.uid).exists()))",
+          ".validate": "newData.hasChildren(['uid', 'heartbeatAt'])"
+        },
+        "hostKeys": {
+          ".write": false
+        },
+        "hostClaims": {
+          "$uid": {
+            ".write": "$uid === auth.uid",
+            ".validate": "newData.parent().parent().child('hostKeys/' + newData.val()).exists()"
+          }
+        },
+        "clock": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "phase": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isString() && newData.val().matches(/^(lobby|briefing|newsflash|investigate|report|decide|india|results|hearing|debrief|ended)$/)"
+        },
+        "round": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 4"
+        },
+        "phaseEndsAt": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isNumber()"
+        },
+        "paused": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isBoolean()"
+        },
+        "pausedRemaining": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isNumber()"
+        },
+        "meter": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10"
+        },
+        "teams": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "results": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          "$round": {
+            ".write": "(root.child('games/' + $room + '/hostLock/uid').val() === auth.uid) && (!data.exists())"
+          }
+        },
+        "campaigns": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "log": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "moleTicks": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "hearingResult": {
+          ".write": "(root.child('games/' + $room + '/hostLock/uid').val() === auth.uid) && (!data.exists())"
+        },
+        "final": {
+          ".write": "(root.child('games/' + $room + '/hostLock/uid').val() === auth.uid) && (!data.exists())"
+        },
+        "secrets": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$code": {
+            ".read": "root.child('games/' + $room + '/' + 'players/' + $code + '/uid').val() === auth.uid"
+          }
+        },
+        "keys": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "pins": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid"
+        },
+        "codeWords": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$team": {
+            ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team"
+          }
+        },
+        "players": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$code": {
+            "uid": {
+              ".write": "(newData.val() === auth.uid) && (!data.exists() || data.val() === auth.uid) && (newData.parent().parent().parent().child('claims/' + $code + '/' + auth.uid).exists())"
+            },
+            "connected": {
+              ".write": "newData.parent().child('uid').val() === auth.uid",
+              ".validate": "newData.isBoolean()"
+            },
+            "lastSeen": {
+              ".write": "newData.parent().child('uid').val() === auth.uid",
+              ".validate": "newData.isNumber()"
+            }
+          }
+        },
+        "claims": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$code": {
+            "$uid": {
+              ".write": "$uid === auth.uid",
+              ".validate": "root.child('games/' + $room + '/' + 'keys/' + $code + '/' + newData.val()).exists()"
+            }
+          }
+        },
+        "members": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$uid": {
+            ".read": "$uid === auth.uid",
+            ".write": "($uid === auth.uid) || (root.child('games/' + $room + '/hostLock/uid').val() === auth.uid)",
+            ".validate": "(newData.child('team').isString()) && (((newData.child('code').isString()) && (newData.parent().parent().child('players/' + newData.child('code').val() + '/uid').val() === $uid) && (newData.parent().parent().child('players/' + newData.child('code').val() + '/team').val() === newData.child('team').val())) || ((newData.child('terminal').val() === true) && (newData.parent().parent().child('terminals/' + newData.child('team').val() + '/uid').val() === $uid)))"
+          }
+        },
+        "terminalClaims": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$team": {
+            "$uid": {
+              ".write": "$uid === auth.uid",
+              ".validate": "root.child('games/' + $room + '/' + 'pins/' + $team + '/' + newData.val()).exists()"
+            }
+          }
+        },
+        "terminals": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$team": {
+            "uid": {
+              ".write": "(newData.val() === auth.uid) && (newData.parent().parent().parent().child('terminalClaims/' + $team + '/' + auth.uid).exists())"
+            },
+            "connected": {
+              ".write": "newData.parent().child('uid').val() === auth.uid",
+              ".validate": "newData.isBoolean()"
+            },
+            "at": {
+              ".write": "newData.parent().child('uid').val() === auth.uid",
+              ".validate": "newData.isNumber()"
+            }
+          }
+        },
+        "answers": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$round": {
+            "$code": {
+              ".read": "root.child('games/' + $room + '/' + 'players/' + $code + '/uid').val() === auth.uid",
+              ".write": "(root.child('games/' + $room + '/' + 'players/' + $code + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'investigate' || root.child('games/' + $room + '/phase').val() === 'report'))",
+              ".validate": "newData.hasChildren(['submittedAt'])",
+              "analysis": {
+                ".validate": "newData.isString() && newData.val().length <= 2000"
+              },
+              "report": {
+                ".validate": "newData.isString() && newData.val().length <= 500"
+              },
+              "codeWordHit": {
+                ".validate": "newData.isBoolean()"
+              },
+              "submittedAt": {
+                ".validate": "newData.isNumber()"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
+        },
+        "proposals": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$round": {
+            "$team": {
+              ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team",
+              "$code": {
+                ".write": "(root.child('games/' + $room + '/' + 'players/' + $code + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/' + 'players/' + $code + '/team').val() === $team) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide' || root.child('games/' + $room + '/phase').val() === 'india'))",
+                "headline": {
+                  ".validate": "newData.isString() && newData.val().length <= 90"
+                },
+                "text": {
+                  ".validate": "newData.isString() && newData.val().length <= 1000"
+                }
+              }
+            }
+          }
+        },
+        "decisions": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$round": {
+            "$team": {
+              ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team",
+              ".write": "((root.child('games/' + $room + '/' + 'terminals/' + $team + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide')) && ($team !== 'india')) || (root.child('games/' + $room + '/hostLock/uid').val() === auth.uid)",
+              "headline": {
+                ".validate": "newData.isString() && newData.val().length <= 90"
+              }
+            }
+          }
+        },
+        "india": {
+          ".read": "(auth != null && root.child('games/' + $room + '/' + 'members/' + auth.uid).exists())",
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$round": {
+            ".write": "((root.child('games/' + $room + '/' + 'terminals/' + 'india' + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide' || root.child('games/' + $room + '/phase').val() === 'india'))) || (root.child('games/' + $room + '/hostLock/uid').val() === auth.uid)"
+          }
+        },
+        "cables": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$team": {
+            ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team"
+          }
+        },
+        "exposes": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$round": {
+            "$team": {
+              ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team",
+              "codeWord": {
+                ".write": "(root.child('games/' + $room + '/' + 'terminals/' + $team + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide'))",
+                ".validate": "newData.isString() && newData.val().length <= 60"
+              },
+              "target": {
+                ".write": "(root.child('games/' + $room + '/' + 'terminals/' + $team + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide'))",
+                ".validate": "newData.val() === 'usa' || newData.val() === 'ussr'"
+              },
+              "submittedAt": {
+                ".write": "(root.child('games/' + $room + '/' + 'terminals/' + $team + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/round').val() + '' === $round) && ((root.child('games/' + $room + '/phase').val() === 'decide'))",
+                ".validate": "newData.isNumber()"
+              }
+            }
+          }
+        },
+        "hearing": {
+          ".write": "root.child('games/' + $room + '/hostLock/uid').val() === auth.uid",
+          "$team": {
+            ".read": "root.child('games/' + $room + '/' + 'members/' + auth.uid + '/team').val() === $team",
+            "votes": {
+              "$code": {
+                ".write": "(root.child('games/' + $room + '/' + 'players/' + $code + '/uid').val() === auth.uid) && (root.child('games/' + $room + '/' + 'players/' + $code + '/team').val() === $team) && ((root.child('games/' + $room + '/phase').val() === 'hearing'))",
+                ".validate": "(newData.isString()) && (root.child('games/' + $room + '/' + 'players/' + newData.val() + '/team').val() === $team)"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

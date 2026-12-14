@@ -1,0 +1,73 @@
+# Builds the site and publishes it on GitHub Pages every time something is pushed to main.
+# One-time setup (see README.md, "Deploy"):
+#   1. Repository Settings > Pages > Source: "GitHub Actions".
+#   2. Repository Settings > Secrets and variables > Actions > New repository secret:
+#      name VITE_FIREBASE_API_KEY, value = the apiKey from the Firebase console.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # also lets you run it by hand from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false # never stop a deploy halfway
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # The game rules engine tests (no database needed). A failing test stops the deploy.
+      - run: npm test
+
+      - name: Check the Firebase key secret is set
+        env:
+          VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
+        run: |
+          if [ -z "$VITE_FIREBASE_API_KEY" ]; then
+            echo "::error::The repository secret VITE_FIREBASE_API_KEY is missing. See README.md, Deploy."
+            exit 1
+          fi
+
+      - name: Build
+        env:
+          VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
+          VITE_USE_EMULATOR: '0'
+        run: npm run build
+
+      # The plain code words must never be on the website (only their hashes are).
+      - name: Check no secret files were built into the site
+        run: |
+          if [ -e dist/private ] || [ -n "$(find dist -iname '*codeword*' -o -iname '.env*')" ]; then
+            echo "::error::private/, a code-words file or an .env file was found in dist/. Do not publish."
+            exit 1
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

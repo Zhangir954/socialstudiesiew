@@ -1,0 +1,302 @@
+{
+  "_note": "Every game number lives here. Balance the game by editing this file only.",
+  "start": {
+    "budget": 10,
+    "credibility": 5,
+    "credibilityMax": 10,
+    "meter": 5,
+    "meterMin": 0,
+    "meterMax": 10,
+    "development": 0
+  },
+  "teams": {
+    "usa": {
+      "name": "USA",
+      "capital": "Washington",
+      "size": 5,
+      "superpower": true
+    },
+    "ussr": {
+      "name": "USSR",
+      "capital": "Moscow",
+      "size": 5,
+      "superpower": true
+    },
+    "india": {
+      "name": "India",
+      "capital": "New Delhi",
+      "size": 4,
+      "superpower": false
+    }
+  },
+  "jobs": {
+    "_note": "PROPOSED job names, not from the spec. Replace with the group's own.",
+    "usa": [
+      "Commander",
+      "Analyst",
+      "Editor",
+      "Treasurer",
+      "Diplomat"
+    ],
+    "ussr": [
+      "Commander",
+      "Analyst",
+      "Editor",
+      "Treasurer",
+      "Diplomat"
+    ],
+    "india": [
+      "PM's Office",
+      "Analyst",
+      "Broadcaster",
+      "Planner"
+    ]
+  },
+  "media": {
+    "usa": [
+      {
+        "id": "newspaper",
+        "label": "Newspaper",
+        "cost": 2
+      },
+      {
+        "id": "poster",
+        "label": "Poster",
+        "cost": 2
+      },
+      {
+        "id": "voa",
+        "label": "Voice of America broadcast",
+        "cost": 3,
+        "radio": true
+      },
+      {
+        "id": "film",
+        "label": "Film / newsreel",
+        "cost": 5
+      },
+      {
+        "id": "tv",
+        "label": "TV address",
+        "cost": 4,
+        "fromRound": 1
+      }
+    ],
+    "ussr": [
+      {
+        "id": "pravda",
+        "label": "Pravda article",
+        "cost": 2
+      },
+      {
+        "id": "poster",
+        "label": "Poster",
+        "cost": 2
+      },
+      {
+        "id": "radiomoscow",
+        "label": "Radio Moscow",
+        "cost": 2,
+        "radio": true
+      },
+      {
+        "id": "film",
+        "label": "Film / newsreel",
+        "cost": 5
+      },
+      {
+        "id": "jam",
+        "label": "Jam enemy broadcast",
+        "cost": 2,
+        "jam": true,
+        "_note": "Cancels one USA radio campaign that round."
+      }
+    ],
+    "india": [
+      {
+        "id": "air",
+        "label": "All India Radio broadcast",
+        "cost": 0,
+        "perRound": 1
+      }
+    ],
+    "maxPerRound": 2,
+    "budgetCarriesOver": true
+  },
+  "audiences": [
+    {
+      "id": "india",
+      "label": "India",
+      "meterFactor": 1
+    },
+    {
+      "id": "enemy",
+      "label": "Enemy public",
+      "meterFactor": 0.5
+    },
+    {
+      "id": "home",
+      "label": "Home public",
+      "meterFactor": 0,
+      "credibilityGain": 1
+    }
+  ],
+  "techniques": [
+    {
+      "id": "hero",
+      "label": "Hero image"
+    },
+    {
+      "id": "enemy",
+      "label": "Enemy image"
+    },
+    {
+      "id": "fear",
+      "label": "Fear"
+    },
+    {
+      "id": "bandwagon",
+      "label": "Bandwagon"
+    },
+    {
+      "id": "omission",
+      "label": "Omission"
+    }
+  ],
+  "truth": [
+    {
+      "id": "truth",
+      "label": "Truth",
+      "influence": 1
+    },
+    {
+      "id": "spin",
+      "label": "Spin",
+      "influence": 2
+    },
+    {
+      "id": "lie",
+      "label": "Lie",
+      "influence": 3,
+      "notInRounds": [
+        1
+      ]
+    }
+  ],
+  "influence": {
+    "indiaBonusMin": 0,
+    "indiaBonusMax": 2,
+    "lowCredibilityThreshold": 3,
+    "lowCredibilityPenalty": 1,
+    "meterCapPerTeamPerRound": 2,
+    "halfPoints": true,
+    "_note": "Group decisions (14 Dec 2026): one Decision Order = one campaign; half points allowed. The cap applies to campaign influence only (not aid or Expose). Low Credibility is checked at the start of the round."
+  },
+  "expose": {
+    "targetTruthLevels": [
+      "spin",
+      "lie"
+    ],
+    "targetCredibility": -3,
+    "targetInfluence": -2,
+    "exposerInfluence": 1
+  },
+  "aid": {
+    "cost": 3,
+    "indiaDevelopment": 2,
+    "meterTowardGiver": 1
+  },
+  "sputnikShock": {
+    "afterRound": 1,
+    "team": "usa",
+    "budget": 3
+  },
+  "mole": {
+    "teams": [
+      "usa",
+      "ussr"
+    ],
+    "influencePerCodeWordUsed": 1,
+    "influencePerSabotageGoal": 1,
+    "goalsPerMole": 2,
+    "sabotageGoals": [
+      {
+        "id": "lie",
+        "text": "Get your team to choose Lie at least once."
+      },
+      {
+        "id": "film2",
+        "text": "Get your team to buy Film twice."
+      },
+      {
+        "id": "wrongAudience",
+        "text": "Get your team to aim one campaign at the wrong audience."
+      },
+      {
+        "id": "enemyR3",
+        "text": "Get your team to use Enemy Image in Round 3."
+      }
+    ],
+    "pointsMoveMeter": true,
+    "_note": "Group decisions (14 Dec 2026): mole points move the final meter at the debrief, before the winner. A code word counts as used when the mole's real side makes a successful Expose with it (after an Intercepted cable)."
+  },
+  "hearing": {
+    "correctCredibility": 1,
+    "wrongCredibility": -2,
+    "tieMeansNobody": true
+  },
+  "win": {
+    "superpowerTieBreak": "credibility",
+    "indiaMeterMin": 4,
+    "indiaMeterMax": 6,
+    "indiaDevelopmentMin": 6
+  },
+  "phaseMinutes": {
+    "_note": "Round 1 is the 12-minute tutorial (no Report step). Rounds 2-4 are 18 minutes. 'briefing' length is a PROPOSAL; the spec does not set it.",
+    "briefing": 5,
+    "tutorial": {
+      "newsflash": 1,
+      "investigate": 4,
+      "decide": 3,
+      "india": 2,
+      "results": 2
+    },
+    "round": {
+      "newsflash": 1,
+      "investigate": 6,
+      "report": 1,
+      "decide": 4,
+      "india": 3,
+      "results": 3
+    },
+    "hearing": 3,
+    "debrief": 10
+  },
+  "rounds": [
+    {
+      "n": 1,
+      "title": "Sputnik",
+      "date": "Oct 1957",
+      "tutorial": true,
+      "day": 1
+    },
+    {
+      "n": 2,
+      "title": "U-2 incident",
+      "date": "May 1960",
+      "day": 1
+    },
+    {
+      "n": 3,
+      "title": "Berlin Wall",
+      "date": "Aug 1961",
+      "day": 2
+    },
+    {
+      "n": 4,
+      "title": "Cuban Missile Crisis + Sino-Indian War",
+      "date": "Oct 1962",
+      "day": 2
+    }
+  ]
+}
