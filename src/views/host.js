@@ -92,7 +92,7 @@ export function mountHost(app) {
     meterR.update(g.meter, () => meter(g.meter, rules, { big: true }));
     scores.update(g.teams, () => scoreboard(g));
     roster.update([g.players, g.teams], () => rosterPanel(g));
-    status.update([g.phase, g.round, g.answers, g.proposals, g.decisions, g.india], () => statusPanel(g));
+    status.update([g.phase, g.round, g.answers, g.proposals, g.decisions, g.india, g.players, g.hearing], () => statusPanel(g));
     logR.update(g.log, () => h('ol.log-list', Object.values(g.log || {}).sort((a, b) => b.t - a.t)
       .map((e) => h('li', h('time', new Date(e.t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })), ' ', e.text))));
   }
